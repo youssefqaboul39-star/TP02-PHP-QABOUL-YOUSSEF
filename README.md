@@ -18,5 +18,5 @@ TP 02 PHP — Programmation Web 2 — 2026/2027
 10. Exercice 10 : Formulaires
     - [GET (HTML)](ex10_get.html)
     - [GET (PHP)](ex10_get.php)
-    - [GET (HTML)](ex10_post.html)
-    - [GET (PHP)](ex10_post.php)
+    - [POST (HTML)](ex10_post.html)
+    - [POST (PHP)](ex10_post.php)
